@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestor de Tareas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🌸 Gestor de Tareas 🌸</h1>
+
+<p id="mensajeInfo"></p>
+
+<form id="formulario">
+    <input 
+        type="text" 
+        id="tareaInput" 
+        placeholder="Escribe una nueva tarea..." 
+        required
+    >
+    <input 
+        type="datetime-local" 
+        id="fechaLimite" 
+        aria-label="Fecha límite (opcional)"
+    >
+    <button type="submit">Agregar</button>
+</form>
+
+<h2>📌 Tareas Pendientes</h2>
+<ul id="listaPendientes"></ul>
+
+<h2>🎀 Tareas Realizadas</h2>
+<ul id="listaCompletadas"></ul>
+
+<div class="estadisticas">
+    <span>Total: <span id="total">0</span></span>
+    <span>Completadas: <span id="completadas">0</span></span>
+    <span>Pendientes: <span id="pendientes">0</span></span>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

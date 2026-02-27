@@ -1,0 +1,204 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ffe6f0, #ffd6eb);
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.15);
+}
+
+#mensajeInfo {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: opacity 0.5s ease;
+    opacity: 0;
+}
+
+#mensajeInfo.warning {
+    color: #c9184a;
+}
+
+#mensajeInfo.error {
+    color: red;
+}
+
+#mensajeInfo.success {
+    color: #2d6a4f;
+}
+
+h1 {
+    text-align: center;
+    color: #d63384;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #d63384;
+    border-bottom: 2px solid #ffd1e8;
+    padding-bottom: 5px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ffb6d9;
+    border-radius: 8px;
+    outline: none;
+}
+
+form input[type="datetime-local"] {
+    max-width: 220px;
+}
+
+form input:focus {
+    border-color: #d63384;
+}
+
+form button {
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #ff69b4;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #d63384;
+}
+
+#listaPendientes,
+#listaCompletadas {
+    list-style: none;
+    padding: 0;
+}
+
+.tarea-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.tarea-item:hover {
+    transform: scale(1.02);
+}
+
+.tarea-item.hover {
+    box-shadow: 0 0 0 3px rgba(214, 51, 132, 0.25);
+}
+
+.tarea-item span {
+    flex: 1;
+    font-weight: 500;
+}
+
+.info-tarea {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.info-tarea small {
+    font-size: 12px;
+    color: #6f6f6f;
+}
+
+.tarea-item button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color: #ff85c1;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.tarea-item button:hover {
+    background-color: #d63384;
+}
+
+.tarea-item.pendiente {
+    border: 2px solid #ffb3c6;
+    background-color: #fff0f5;
+}
+
+.tarea-item.pendiente span {
+    color: #c9184a;
+    font-weight: bold;
+}
+
+.tarea-item.completada {
+    border: 2px solid #a8e6cf;
+    background-color: #f0fff4;
+}
+
+.tarea-item.completada span {
+    color: #2d6a4f;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+
+.contador-due {
+    font-size: 12px;
+    color: #6f6f6f;
+    display: block;
+    margin-top: 6px;
+}
+
+.estadisticas {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #c2185b;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    .tarea-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .estadisticas {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
